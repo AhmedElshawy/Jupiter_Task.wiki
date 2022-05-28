@@ -6,3 +6,4 @@ It is a simple API which gives you the ability to download excel file for employ
 * Microsoft.EnitityFrameWorkCore.Design
 * Microsoft.EnitityFrameWorkCore.SqlServer
 * Microsoft.EnitityFrameWorkCore.Tools
+* EPPlus
