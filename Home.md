@@ -12,6 +12,6 @@ It is a simple API which gives you the ability to download excel file for employ
 1. Clone the repo into your local machine
 `https://github.com/AhmedElshawy/Jupiter_Task.git`
 2. Open package manger console
-3. Write update-database
+3. Write `update-database`
 4. Run the application so that dummy data will be seeded
 5. Using swagger page, Hit the end point to download the file 
