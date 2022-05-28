@@ -1,6 +1,12 @@
 ## Description
 It is a simple API which gives you the ability to download excel file for employees data stored in our company database.
 
+## Features
+* Code first 
+* Seeding dummy data from Json file when application runs
+* API end ponit to download the required excel file
+* Using the EPPlus package to write in the excel file
+
 ## Used Packages
 * Microsoft.EnitityFrameWorkCore
 * Microsoft.EnitityFrameWorkCore.Design
