@@ -7,3 +7,10 @@ It is a simple API which gives you the ability to download excel file for employ
 * Microsoft.EnitityFrameWorkCore.SqlServer
 * Microsoft.EnitityFrameWorkCore.Tools
 * EPPlus
+
+## Get started
+1. Clone the repo into your local machine
+2. Open package manger console
+3. Write update-database
+4. Run the application so that dummy data will be seeded
+5. Using swagger page, Hit the end point to download the file 
